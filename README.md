@@ -2,7 +2,7 @@
 
 This repository contains the optimized C++ implementation and reproducibility
 materials accompanying the manuscript **Exact dynamic computation of ball
-covariance for metric-valued data: Algorithms and complexity bounds**.
+covariance for metric-valued data**.
 
 ## Overview
 
