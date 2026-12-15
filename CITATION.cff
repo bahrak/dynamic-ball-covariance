@@ -4,8 +4,8 @@ message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "Exact dynamic computation of ball covariance for metric-valued data: Algorithms and complexity bounds"
 authors:
-  - family-names: "YOUR LAST NAME"
-    given-names: "YOUR FIRST NAME"
+  - family-names: "Bahrak"
+    given-names: "Behnam"
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/USERNAME/dynamic-ball-covariance"
