@@ -1,0 +1,18 @@
+# Replace the author placeholders and repository URL before publishing.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Exact dynamic computation of ball covariance for metric-valued data: Algorithms and complexity bounds"
+authors:
+  - family-names: "YOUR LAST NAME"
+    given-names: "YOUR FIRST NAME"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/USERNAME/dynamic-ball-covariance"
+keywords:
+  - ball covariance
+  - dependence measures
+  - metric-valued data
+  - statistical computing
+  - dynamic data structures
+  - computational complexity
